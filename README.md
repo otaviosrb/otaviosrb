@@ -38,12 +38,6 @@
 
 ---
 
-## 📈 Estatísticas
-
-![GitHub Streak](https://streak-stats.demolab.com?user=otaviosrb&theme=tokyonight)
-
----
-
 ## 🎯 Objetivo
 
 Evoluir constantemente como desenvolvedor e transformar conhecimento em soluções práticas e úteis.
