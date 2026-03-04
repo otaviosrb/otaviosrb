@@ -19,13 +19,13 @@
 ## 🛠️ Tecnologias
 
 ### 💻 Linguagens
-![Python](https://img.shields.io/badge/-Python-333333?style=flat&logo=python)
-![HTML5](https://img.shields.io/badge/-HTML5-333333?style=flat&logo=html5)
-![CSS3](https://img.shields.io/badge/-CSS3-333333?style=flat&logo=css3)
+![Python](https://img.shields.io/badge/Python-333333?style=flat&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-333333?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-333333?style=flat&logo=css3&logoColor=white)
 
 ### ⚙️ Ferramentas
-![Git](https://img.shields.io/badge/-Git-333333?style=flat&logo=git)
-![VS Code](https://img.shields.io/badge/-VSCode-333333?style=flat&logo=visualstudiocode)
+![Git](https://img.shields.io/badge/Git-333333?style=flat&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/VSCode-333333?style=flat&logo=visual-studio-code&logoColor=white)
 
 ---
 
