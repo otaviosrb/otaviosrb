@@ -1,16 +1,57 @@
-## Hi there 👋
+# 👋 Fala aí, eu sou o Otávio!
 
-<!--
-**otaviosrb/otaviosrb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Estudante de programação focado em desenvolvimento e automação  
+🚀 Construindo projetos que resolvem problemas reais  
+📍 Brasil  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 Atualmente estudando
+
+- Python avançado
+- Estruturas de dados
+- Banco de dados
+- Desenvolvimento Web (HTML e CSS)
+- Versionamento com Git
+
+---
+
+## 🛠️ Tecnologias
+
+### 💻 Linguagens
+![Python](https://img.shields.io/badge/-Python-333333?style=flat&logo=python)
+![HTML5](https://img.shields.io/badge/-HTML5-333333?style=flat&logo=html5)
+![CSS3](https://img.shields.io/badge/-CSS3-333333?style=flat&logo=css3)
+
+### ⚙️ Ferramentas
+![Git](https://img.shields.io/badge/-Git-333333?style=flat&logo=git)
+![VS Code](https://img.shields.io/badge/-VSCode-333333?style=flat&logo=visualstudiocode)
+
+---
+
+## 📌 Projetos em destaque
+
+🔹 Sistema de recomendação de amigos  
+🔹 Projetos de automação com Python  
+🔹 Exercícios e desafios de programação  
+
+(Em breve mais projetos completos voltados para resolver problemas reais.)
+
+---
+
+## 📈 Estatísticas
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SEUUSUARIO&show_icons=true&theme=tokyonight)
+
+---
+
+## 🎯 Objetivo
+
+Evoluir constantemente como desenvolvedor e transformar conhecimento em soluções práticas e úteis.
+
+---
+
+## 📫 Contato
+
+- LinkedIn: (adicione aqui depois)
+- Email: (opcional)
