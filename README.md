@@ -68,11 +68,3 @@ Focado em desenvolvimento de software e automação. Atualmente estudando Python
     </td>
   </tr>
 </table>
-
-### 🟩 Atividade de Commits
-
----
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/otaviosrb/otaviosrb/output/contributions-dark.svg" alt="Quadro de contribuições de otaviosrb no GitHub" width="100%" />
-</p>
